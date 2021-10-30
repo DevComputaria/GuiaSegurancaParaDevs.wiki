@@ -1,3 +1,5 @@
+# ESCOPO 
+
 O PADRÃO DE Codificação Segura CERT C foi desenvolvido especificamente para versões da linguagem de programação C definidas por
 
 - ISO/IEC 9899:2011 ISO/IEC, Linguagens de Programação — C, 3ª ed. [[ISO/IEC 9899:2011]](https://wiki.sei.cmu.edu/confluence/display/c/AA.+Bibliography#AA.Bibliography-ISO-IEC9899-2011)
