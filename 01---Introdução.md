@@ -1,6 +1,6 @@
 # INTRODUÇÃO
 
-- [Âmbito](https://github.com/DevComputaria/GuiaSegurancaParaDevs/wiki/%C3%82mbito)
+- [Escopo](https://github.com/DevComputaria/GuiaSegurancaParaDevs/wiki/%C3%82mbito)
 - [Público]()
 - [Como este padrão de codificação é organizado]()
 - [História]()
